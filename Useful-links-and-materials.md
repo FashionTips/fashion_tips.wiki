@@ -1,2 +1,2 @@
 # Links go here:
-spring-projects.ru/guides/ на ру
+http://spring-projects.ru/guides/ по срингу на ру
