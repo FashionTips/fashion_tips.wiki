@@ -1,2 +1,2 @@
 # Links go here:
-* example
+spring-projects.ru/guides/ на ру
