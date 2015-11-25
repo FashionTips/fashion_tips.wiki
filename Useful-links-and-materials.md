@@ -7,3 +7,5 @@ https://spring.io/guides/tutorials/spring-security-and-angular-js/ - Spring Secu
 
 http://rutracker.org/forum/viewtopic.php?t=5043464 Approved by Maxim Dolia
 
+http://pcottle.github.io/learnGitBranching/ git tutotial
+
