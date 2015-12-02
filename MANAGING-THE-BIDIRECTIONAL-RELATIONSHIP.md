@@ -1,0 +1,1 @@
+https://notesonjava.wordpress.com/2008/11/03/managing-the-bidirectional-relationship/
