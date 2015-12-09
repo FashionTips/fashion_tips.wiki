@@ -5,6 +5,8 @@ http://www.objectdb.com/java/jpa/persistence/overview - Неплохое опи�
 
 http://habrahabr.ru/company/luxoft/blog/256877/ - Хороший гайд по стандартным и нестандартным коллекциям
 
+http://habrahabr.ru/company/luxoft/blog/270383/ - хороший пример работы со Stream API
+
 https://en.wikibooks.org/wiki/Java_Persistence - содержательное описание всех параметров(аннотаций) JPA провайдера.
 
 Наша REST API Specification: https://docs.google.com/document/d/1xmZD_efbEODDbFU1aCOo3j_fcpJ1OpFTdDNnfMgHT0M
