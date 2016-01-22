@@ -9,4 +9,6 @@ http://habrahabr.ru/company/luxoft/blog/270383/ - хороший пример р
 
 https://en.wikibooks.org/wiki/Java_Persistence - содержательное описание всех параметров(аннотаций) JPA провайдера.
 
+http://porterhead.blogspot.com/2013/01/writing-rest-services-in-java-part-3.html - хорошое описание как делать Email Verification
+
 Наша REST API Specification: https://docs.google.com/document/d/1xmZD_efbEODDbFU1aCOo3j_fcpJ1OpFTdDNnfMgHT0M
