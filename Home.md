@@ -11,4 +11,6 @@ https://en.wikibooks.org/wiki/Java_Persistence - содержательное о
 
 http://porterhead.blogspot.com/2013/01/writing-rest-services-in-java-part-3.html - хорошое описание как делать Email Verification
 
+https://angular-ui.github.io/bootstrap/ - angular directievs
+
 Наша REST API Specification: https://docs.google.com/document/d/1xmZD_efbEODDbFU1aCOo3j_fcpJ1OpFTdDNnfMgHT0M
